@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+sdv
+fastmcp
+pytest
